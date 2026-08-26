@@ -40,3 +40,6 @@
 - [x] Review the existing Karossy Foods banner implementation.
 - [x] Apply the supplied dry-food export image with a contrast-safe text overlay.
 - [x] Verify the revised banner on desktop and mobile, then save a delivery checkpoint. The supplied food-export image crops correctly and the existing overlay keeps the hero copy readable at both sizes.
+- [x] Review The offer image placement and sizing.
+- [x] Apply the supplied dry-fish image to The offer section.
+- [x] Verify The offer section on desktop and mobile, then save a delivery checkpoint. The supplied vertical dry-fish image displays cleanly beside the offer copy on desktop and is preserved within the responsive stacked layout on mobile.
