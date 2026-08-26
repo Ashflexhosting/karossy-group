@@ -29,3 +29,6 @@
 - [x] Review the property and service detail route structures.
 - [x] Implement accessible breadcrumbs for property and service detail views.
 - [x] Verify breadcrumb navigation and save a delivery checkpoint. Breadcrumb trails remain legible at desktop and mobile sizes, with the current page clearly marked and parent routes available as links.
+- [x] Inspect the mobile menu layout and overflow behaviour. The fixed menu did not establish its own touch-scroll context, and the persistent mobile action bar could overlap lower navigation actions.
+- [x] Implement touch-safe scrolling and spacing in the mobile menu.
+- [x] Verify the corrected mobile menu and save a delivery checkpoint. The menu now owns its viewport with vertical touch scrolling, background-scroll locking and no persistent-action-bar overlap.

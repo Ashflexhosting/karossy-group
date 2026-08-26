@@ -3,5 +3,6 @@ import App from "./App";
 import "./index.css";
 import "./logo-colors.css";
 import "./detail-breadcrumbs.css";
+import "./mobile-menu-fix.css";
 
 createRoot(document.getElementById("root")!).render(<App />);

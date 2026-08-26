@@ -1,0 +1,9 @@
+/* Mobile navigation correction: the menu owns the viewport and scrolls independently of the document. */
+@media(max-width:920px){
+  body.mobile-nav-open{overflow:hidden;touch-action:none}
+  .mobile-menu{z-index:80!important;overflow-y:auto!important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding-bottom:calc(42px + env(safe-area-inset-bottom));scrollbar-width:thin;scrollbar-color:var(--brass) rgba(255,255,255,.08)}
+  .mobile-menu-links{flex:0 0 auto;padding-bottom:23px}.mobile-menu-actions{flex:0 0 auto;position:sticky;bottom:0;padding-top:16px;padding-bottom:max(4px,env(safe-area-inset-bottom));background:linear-gradient(0deg,var(--paper) 74%,rgba(251,251,248,0))}
+  body.mobile-nav-open .mobile-action-bar{transform:translateY(calc(100% + env(safe-area-inset-bottom)));pointer-events:none}
+  .mobile-action-bar{transition:transform .2s cubic-bezier(.23,1,.32,1)}
+}
+@media(max-width:620px){.mobile-menu{padding:28px 18px calc(36px + env(safe-area-inset-bottom))}.mobile-menu-links a{font-size:clamp(30px,10vw,38px);padding:14px 0}.mobile-menu-actions{display:grid;grid-template-columns:1fr 1fr}.mobile-menu-actions .button{min-width:0;padding-left:10px;padding-right:10px;font-size:10px}}
