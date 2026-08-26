@@ -2,7 +2,7 @@
 @media(min-width:921px){
   .header-inner{position:relative;justify-content:space-between}
   .desktop-nav{position:absolute;left:50%;margin-left:0!important;transform:translateX(-50%);gap:17px}
-  .desktop-nav a{font-size:16px!important;letter-spacing:-.025em;white-space:nowrap}
+  .desktop-nav a{font-size:14px!important;letter-spacing:-.015em;white-space:nowrap}
   .header-actions{margin-left:auto}
 }
 @media(min-width:921px) and (max-width:1420px){.header-actions .text-action{display:none}}
