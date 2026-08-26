@@ -49,6 +49,9 @@
 - [x] Define a realistic dried-snails, dried-fish and African export-items composition.
 - [x] Generate and apply the new multi-product export-sourcing image.
 - [x] Verify the revised The offer section across responsive layouts. The managed image URL is deployed and replaces its temporary generation state automatically when ready.
+- [x] Review the four Catalogue preview products and their image requirements.
+- [x] Generate matching realistic export-product images for palm oil, garri, dry snails and crayfish.
+- [x] Apply the image set to the Catalogue preview and verify the responsive layout. The reserved managed URLs are deployed and will replace their temporary generation states automatically when ready.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
