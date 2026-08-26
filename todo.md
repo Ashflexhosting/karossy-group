@@ -52,6 +52,9 @@
 - [x] Review the four Catalogue preview products and their image requirements.
 - [x] Generate matching realistic export-product images for palm oil, garri, dry snails and crayfish.
 - [x] Apply the image set to the Catalogue preview and verify the responsive layout. The reserved managed URLs are deployed and will replace their temporary generation states automatically when ready.
+- [x] Review the remaining Egusi, Kilishi, Ogbono and Nigerian Spice Selection records.
+- [x] Generate matching realistic export-product images for the remaining four catalogue items.
+- [x] Apply and verify the remaining catalogue images in the responsive site. The reserved managed URLs are deployed and will replace their temporary generation states automatically when ready.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
