@@ -65,6 +65,9 @@
 - [x] Review the current 16px minimum-type overrides.
 - [x] Reset the site-wide minimum to 12px and restore compact responsive treatments.
 - [x] Verify the revised 12px scale on desktop and mobile, then save a delivery checkpoint. The compact announcement treatment and mobile header remain clear, while the site-wide visible-text minimum is now 12px.
+- [x] Review the current 12px minimum-type override.
+- [x] Reset the site-wide visible-text minimum to 10px.
+- [x] Verify the compact 10px scale and save a delivery checkpoint. The mobile catalogue header, content and action controls remain orderly with the site-wide visible-text minimum now set to 10px.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
