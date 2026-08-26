@@ -30,12 +30,17 @@ function Footer() {
 }
 
 function MobileActionBar() { return <div className="mobile-action-bar" aria-label="Quick contact actions"><a href={CONTACT.phoneHref}>Call us</a><a href={CONTACT.emailHref}>Email us</a><Link href="/quote" className="mobile-action-primary">Enquire</Link></div>; }
+function ScrollToTop() {
+  const [location] = useLocation();
+  useEffect(() => { const frame = window.requestAnimationFrame(() => window.scrollTo({ top: 0, left: 0, behavior: "auto" })); return () => window.cancelAnimationFrame(frame); }, [location]);
+  return null;
+}
 function ScrollReveal() {
   const [location] = useLocation();
   useEffect(() => { let observer: IntersectionObserver | undefined; const frame = window.requestAnimationFrame(() => { document.documentElement.classList.add("scroll-enhanced"); const sections = Array.from(document.querySelectorAll<HTMLElement>("main > section")); sections.forEach((section, index) => { section.classList.add("reveal-section"); section.style.setProperty("--reveal-delay", `${Math.min(index * 35, 175)}ms`); }); observer = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer?.unobserve(entry.target); } }); }, { threshold: 0.08, rootMargin: "0px 0px -8% 0px" }); sections.forEach((section) => observer?.observe(section)); }); return () => { window.cancelAnimationFrame(frame); observer?.disconnect(); }; }, [location]);
   return null;
 }
-export function PageFrame({ children }: { children: ReactNode }) { return <><Header /><ScrollReveal /><main>{children}</main><Footer /><MobileActionBar /></>; }
+export function PageFrame({ children }: { children: ReactNode }) { return <><ScrollToTop /><Header /><ScrollReveal /><main>{children}</main><Footer /><MobileActionBar /></>; }
 export function Eyebrow({ children, tone = "brass" }: { children: ReactNode; tone?: "brass" | "estate" | "foods" }) { return <p className={`eyebrow eyebrow-${tone}`}><span />{children}</p>; }
 export function PageIntro({ label, title, intro, tone = "brass", children }: { label: string; title: string; intro: string; tone?: "brass" | "estate" | "foods"; children?: ReactNode }) { return <section className={`page-intro page-intro-${tone}`}><div className="shell page-intro-grid"><div><Eyebrow tone={tone}>{label}</Eyebrow><h1>{title}</h1></div><div className="page-intro-copy"><p>{intro}</p>{children}</div></div></section>; }
 export function SectionHeading({ label, title, copy, tone = "brass", action }: { label: string; title: string; copy?: string; tone?: "brass" | "estate" | "foods"; action?: ReactNode }) { return <div className="section-heading"><div><Eyebrow tone={tone}>{label}</Eyebrow><h2>{title}</h2>{copy && <p>{copy}</p>}</div>{action}</div>; }
