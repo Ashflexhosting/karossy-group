@@ -59,6 +59,9 @@
 - [x] Add reusable origin and pack-size badges to all catalogue cards.
 - [x] Create reusable product detail pages with product specifications, related items and direct enquiries.
 - [x] Verify the catalogue and product-detail flows across desktop and mobile. Catalogues show factual origin and pack-size badges, and product-detail pages retain direct quote, specification and related-product routes at both breakpoints.
+- [x] Review current text-size declarations and small-text interface treatments.
+- [x] Apply a 16px minimum type size across content, labels and interface text.
+- [x] Verify typography hierarchy and responsive readability, then save a delivery checkpoint. Desktop navigation retains a balanced 16px scale, while mobile hides the dense announcement strip and wraps product breadcrumbs to protect legibility.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
