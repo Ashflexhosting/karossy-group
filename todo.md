@@ -35,3 +35,5 @@
 - [x] Review the mobile header alignment rules.
 - [x] Align the menu trigger to the far-right header edge.
 - [x] Verify the corrected mobile header and save a delivery checkpoint. The menu icon now sits at the far-right edge with a dedicated touch target and clear separation from the logo.
+- [x] Review the Dried & Smoked Fish catalogue entry and references.
+- [x] Replace the fish entry with Dry Snails and verify the product presentation.
