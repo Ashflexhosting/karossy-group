@@ -20,3 +20,6 @@
 - [x] Review the current colour tokens and identify the shared palette changes.
 - [x] Apply the official logo green and magenta palette across shared visual surfaces.
 - [x] Verify visual contrast and responsive presentation, then save a delivery checkpoint. Palette review note: logo green and magenta are retained as division and ribbon cues, while deep ink and brass remain the group-level anchors for readability and corporate balance.
+- [x] Review the current shared header and About page structure. Official review confirms shared phone/email and Facebook, X and Instagram presence, but does not publish named individual profiles; the team section will use transparent role-based contact cards rather than invented personal details.
+- [x] Add the dark header treatment and interactive Our Team cards with contact/social actions.
+- [x] Verify the header and team section on desktop and mobile, then save a delivery checkpoint. Desktop uses hover-revealed contact overlays; the touch layout keeps the same verified contact actions visible by default.
