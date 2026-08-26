@@ -43,6 +43,9 @@
 - [x] Review The offer image placement and sizing.
 - [x] Apply the supplied dry-fish image to The offer section.
 - [x] Verify The offer section on desktop and mobile, then save a delivery checkpoint. The supplied vertical dry-fish image displays cleanly beside the offer copy on desktop and is preserved within the responsive stacked layout on mobile.
+- [x] Define the realistic dry-fish sourcing composition for The offer image.
+- [x] Generate and prepare a custom realistic dry-fish sourcing image.
+- [x] Replace The offer image and verify the updated desktop/mobile section. The reserved generated-image URL is deployed in the responsive section; its live rendering replaces the temporary generation state automatically when ready.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
