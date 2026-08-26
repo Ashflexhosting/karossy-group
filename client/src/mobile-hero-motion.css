@@ -1,4 +1,5 @@
 /* Karossy Group mobile and motion refinement: remove the redundant mobile announcement and keep hero movement restrained. */
 .home-hero-image{will-change:transform;transform:translate3d(0,var(--hero-parallax-y,0px),0) scale(1.035);transition:transform .1s linear}
-@media(max-width:620px){.announcement{display:none}.mobile-menu{inset:70px 0 0}}
+.home-hero .hero-action-short{display:none}
+@media(max-width:620px){.announcement{display:none}.mobile-menu{inset:70px 0 0}.home-hero .hero-actions{flex-wrap:nowrap;gap:8px;margin-top:28px}.home-hero .hero-actions .button{flex:1 1 0;min-width:0;min-height:44px;gap:5px;padding:0 8px;font-size:12px;letter-spacing:0}.home-hero .hero-actions .button svg{width:12px;height:12px;flex:0 0 auto}.home-hero .hero-action-long{display:none}.home-hero .hero-action-short{display:inline}}
 @media(prefers-reduced-motion:reduce){.home-hero-image{transform:scale(1.035)!important;transition:none;will-change:auto}}
