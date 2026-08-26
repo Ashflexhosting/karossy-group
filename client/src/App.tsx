@@ -8,6 +8,7 @@ import { PageFrame } from "./components/SiteShell";
 import Home from "./pages/Home";
 import { RealEstate, Properties, PropertyDetail, ServicePage } from "./pages/EstatePages";
 import { Foods, Catalogue, Quote } from "./pages/FoodPages";
+import ProductDetail from "./pages/ProductDetail";
 import { About, Contact, Insights, Legal, NotFound } from "./pages/GroupPages";
 
 function Router() {
@@ -19,6 +20,7 @@ function Router() {
     <Route path="/properties/:slug" component={PropertyDetail} />
     <Route path="/services/:service" component={ServicePage} />
     <Route path="/foods" component={Foods} />
+    <Route path="/catalogue/:slug" component={ProductDetail} />
     <Route path="/catalogue" component={Catalogue} />
     <Route path="/quote" component={Quote} />
     <Route path="/insights" component={Insights} />
