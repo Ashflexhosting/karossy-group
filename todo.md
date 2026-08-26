@@ -77,6 +77,9 @@
 - [x] Verify the refined navigation scale and header balance across responsive layouts. The 14px desktop menu remains centered and clear; the independent mobile trigger and header layout are unchanged.
 - [x] Review the homepage hero image overlay and reduce its visual obstruction. A lighter directional overlay now reveals more of the supplied hero image while a subtle copy shadow protects legibility.
 - [x] Verify desktop and mobile hero visibility with protected text and action contrast. The image is visibly clearer across both breakpoints, while the directional overlay and subtle copy shadow retain readable hero text and calls to action.
+- [x] Review the mobile announcement strip and homepage hero image behavior.
+- [x] Hide the announcement banner on mobile and implement a reduced-motion-safe hero parallax effect.
+- [x] Verify the responsive header, hero treatment and motion fallback. The announcement strip is absent on mobile with no header gap; desktop and mobile hero imagery retain clear contrast, and the CSS reduced-motion rule fixes the image in place.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.

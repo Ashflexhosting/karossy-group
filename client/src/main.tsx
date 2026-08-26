@@ -8,5 +8,6 @@ import "./desktop-menu.css";
 import "./product-detail.css";
 import "./typography-tokens.css";
 import "./hero-image-visibility.css";
+import "./mobile-hero-motion.css";
 
 createRoot(document.getElementById("root")!).render(<App />);

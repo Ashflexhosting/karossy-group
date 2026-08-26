@@ -1,0 +1,4 @@
+/* Karossy Group mobile and motion refinement: remove the redundant mobile announcement and keep hero movement restrained. */
+.home-hero-image{will-change:transform;transform:translate3d(0,var(--hero-parallax-y,0px),0) scale(1.035);transition:transform .1s linear}
+@media(max-width:620px){.announcement{display:none}.mobile-menu{inset:70px 0 0}}
+@media(prefers-reduced-motion:reduce){.home-hero-image{transform:scale(1.035)!important;transition:none;will-change:auto}}
