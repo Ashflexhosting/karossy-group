@@ -2,7 +2,6 @@
 import { ArrowUpRight, ChevronRight, Menu, X } from "lucide-react";
 import { Link, useLocation } from "wouter";
 import { useEffect, useState, type ReactNode } from "react";
-import { ASSETS } from "@/lib/siteData";
 import { CONTACT } from "@/lib/contact";
 
 const navItems = [
@@ -11,8 +10,8 @@ const navItems = [
   { label: "Insights", href: "/insights" }, { label: "Contact", href: "/contact" },
 ];
 
-export function ExchangeMark({ compact = false }: { compact?: boolean }) {
-  return <Link href="/" className="brand-mark" aria-label="Karossy Group home"><img src={ASSETS.mark} alt="" />{!compact && <span className="brand-wordmark"><strong>KAROSSY</strong><small>GROUP LTD</small></span>}</Link>;
+export function ExchangeMark() {
+  return <Link href="/" className="brand-mark" aria-label="Karossy Group home"><img className="official-brand-logo" src="/manus-storage/karossy-group-official-logo_2e7cdcb0.webp" alt="Karossy Group Ltd — your peace is our goal" /></Link>;
 }
 
 function Header() {
