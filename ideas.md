@@ -97,3 +97,9 @@ The frontend will provide the following content-rich, navigable routes: Home; Ab
 - Prominent imagery is unique by major section and route; the home hero, property feature, food feature, Foods hero, logistics narrative and division cards each carry a distinct visual moment.
 - Property listings and food catalogue cards behave as **editorial ledgers**, using dedicated jade or terracotta division bands, metadata labels and the Exchange Line rather than generic marketplace treatment.
 - Quote and contact forms read as operational briefs through route-line headers, numbered stages, disciplined division colour and documentary-style field rules.
+
+### Content-Rich Editorial Update
+
+- Interior reading copy uses a deliberately larger scale and generous line-height so it feels more like a polished WordPress corporate publication than a sparse product interface.
+- About and Insights each include a distinct photographic exchange composition, using authentic property and product imagery as editorial content rather than decorative filler.
+- Property and catalogue grids retain their ledger hierarchy while increasing image presence, card rhythm and readable content scale.
