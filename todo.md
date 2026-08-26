@@ -26,3 +26,6 @@
 - [x] Review the existing route and scroll behaviour.
 - [x] Add route-aware scroll-to-top behaviour for internal navigation.
 - [x] Verify the new navigation behaviour and save a delivery checkpoint. Destination routes now load at their page-intro top position beneath the shared header.
+- [x] Review the property and service detail route structures.
+- [x] Implement accessible breadcrumbs for property and service detail views.
+- [x] Verify breadcrumb navigation and save a delivery checkpoint. Breadcrumb trails remain legible at desktop and mobile sizes, with the current page clearly marked and parent routes available as links.
