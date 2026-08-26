@@ -37,3 +37,6 @@
 - [x] Verify the corrected mobile header and save a delivery checkpoint. The menu icon now sits at the far-right edge with a dedicated touch target and clear separation from the logo.
 - [x] Review the Dried & Smoked Fish catalogue entry and references.
 - [x] Replace the fish entry with Dry Snails and verify the product presentation.
+- [x] Review the existing Karossy Foods banner implementation.
+- [x] Apply the supplied dry-food export image with a contrast-safe text overlay.
+- [x] Verify the revised banner on desktop and mobile, then save a delivery checkpoint. The supplied food-export image crops correctly and the existing overlay keeps the hero copy readable at both sizes.
