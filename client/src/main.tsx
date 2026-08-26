@@ -7,5 +7,6 @@ import "./mobile-menu-fix.css";
 import "./desktop-menu.css";
 import "./product-detail.css";
 import "./min-font-size.css";
+import "./typography-tokens.css";
 
 createRoot(document.getElementById("root")!).render(<App />);

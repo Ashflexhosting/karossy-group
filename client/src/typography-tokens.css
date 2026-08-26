@@ -1,0 +1,43 @@
+/* Karossy Group typography tokens: one documented scale for display, reading, interface and metadata roles. */
+:root{
+  --font-display:"DM Serif Display",Georgia,serif;
+  --font-body:Manrope,system-ui,sans-serif;
+  --type-display-hero:clamp(3.5rem,7vw,6.56rem);
+  --type-display-page:clamp(3.1rem,6vw,5.15rem);
+  --type-heading-section:clamp(2.45rem,4.5vw,3.8rem);
+  --type-heading-card:clamp(1.4rem,2.1vw,1.8rem);
+  --type-heading-ui:1.125rem;
+  --type-body-lead:1.125rem;
+  --type-body:.9375rem;
+  --type-body-small:.875rem;
+  --type-interface: .875rem;
+  --type-metadata:.6875rem;
+  --type-micro:.625rem;
+  --leading-display:.98;
+  --leading-body:1.7;
+  --leading-compact:1.35;
+  --tracking-metadata:.1em;
+}
+
+/* Semantic utility roles are available to every new page or component. */
+.type-display{font-family:var(--font-display);font-size:var(--type-display-page);line-height:var(--leading-display)}
+.type-section-title{font-family:var(--font-display);font-size:var(--type-heading-section);line-height:var(--leading-display)}
+.type-body{font-family:var(--font-body);font-size:var(--type-body);line-height:var(--leading-body)}
+.type-interface{font-family:var(--font-body);font-size:var(--type-interface);line-height:var(--leading-compact);font-weight:800}
+.type-metadata{font-family:var(--font-body);font-size:var(--type-metadata);letter-spacing:var(--tracking-metadata);line-height:var(--leading-compact);font-weight:800;text-transform:uppercase}
+
+/* Shared role mapping preserves an explicit hierarchy across existing pages. */
+body{font-family:var(--font-body);font-size:var(--type-body)!important;line-height:var(--leading-body)}
+:where(h1){font-family:var(--font-display);font-size:var(--type-display-page)!important;line-height:var(--leading-display)}
+:where(.home-hero h1,.foods-hero h1){font-size:var(--type-display-hero)!important}
+:where(h2,.section-heading h2){font-family:var(--font-display);font-size:var(--type-heading-section)!important;line-height:var(--leading-display)}
+:where(h3){font-size:var(--type-heading-ui)!important;line-height:1.16}
+:where(.product-card h3,.property-card h3,.division-card h3,.insight-card h2,.quote-aside h2){font-size:var(--type-heading-card)!important;line-height:1.08}
+:where(.page-intro-copy>p,.home-hero-content>p,.foods-hero p,.section-heading p,.feature-property-copy>p,.food-spotlight-copy>p,.global-grid>div>p,.story-copy p,.vision-grid>div:last-child p,.property-main-copy>p,.foods-intro-grid p,.buyer-flow-layout>div>p,.food-logistics-grid>div>p,.contact-intro>p,.legal-layout article>p:not(.legal-notice)){font-size:var(--type-body)!important;line-height:var(--leading-body)}
+:where(.division-card p,.product-card-body>p,.service-card p,.insight-card>p,.footer-brand>p,.quote-aside>p,.contact-option span,.property-map p,.property-detail-card>p:last-child,.catalogue-note p,.legal-notice,.contact-launch-note p){font-size:var(--type-body-small)!important;line-height:var(--leading-body)}
+:where(.button,.desktop-nav a,.text-action,.mobile-action-bar a,.product-quote-link,.form-field input,.form-field select,.form-field textarea,input,textarea,select,button){font-size:var(--type-interface)!important;line-height:var(--leading-compact)}
+:where(.eyebrow,.announcement,.footer-label,.property-meta,.product-image span,.product-badge,.product-pack,.arrow-link,.detail-breadcrumb,.product-breadcrumb,.product-spec-label,.product-detail-badges b,.form-field>span,.category-pills button,.property-detail-label,.aside-label,.product-detail-label,.hero-scroll,.footer-contact-link,.footer-bottom,.launch-note){font-size:var(--type-metadata)!important;line-height:var(--leading-compact)}
+
+@media(max-width:620px){
+  :root{--type-display-hero:clamp(3.25rem,15vw,3.82rem);--type-display-page:3.38rem;--type-heading-section:2.7rem;--type-heading-card:1.75rem;--type-body-lead:1.0625rem;--type-interface:.875rem;--type-metadata:.6875rem}
+}

@@ -68,6 +68,9 @@
 - [x] Review the current 12px minimum-type override.
 - [x] Reset the site-wide visible-text minimum to 10px.
 - [x] Verify the compact 10px scale and save a delivery checkpoint. The mobile catalogue header, content and action controls remain orderly with the site-wide visible-text minimum now set to 10px.
+- [x] Review existing typography rules, font imports and shared type overrides.
+- [x] Define explicit heading, body, interface and metadata typography tokens.
+- [x] Apply the tokens to shared text roles and verify desktop/mobile consistency. Desktop hero preserves clear display/body/interface contrast; mobile catalogue retains an orderly title, readable copy, metadata and action hierarchy.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
