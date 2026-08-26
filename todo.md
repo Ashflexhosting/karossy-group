@@ -46,6 +46,9 @@
 - [x] Define the realistic dry-fish sourcing composition for The offer image.
 - [x] Generate and prepare a custom realistic dry-fish sourcing image.
 - [x] Replace The offer image and verify the updated desktop/mobile section. The reserved generated-image URL is deployed in the responsive section; its live rendering replaces the temporary generation state automatically when ready.
+- [x] Define a realistic dried-snails, dried-fish and African export-items composition.
+- [x] Generate and apply the new multi-product export-sourcing image.
+- [x] Verify the revised The offer section across responsive layouts. The managed image URL is deployed and replaces its temporary generation state automatically when ready.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
