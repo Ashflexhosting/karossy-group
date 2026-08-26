@@ -75,6 +75,8 @@
 - [x] Verify original component font sizing on desktop and mobile, then save a delivery checkpoint. Original component-controlled sizes are restored; the desktop hero and mobile catalogue maintain clear hierarchy without a site-wide minimum rule.
 - [x] Review and reduce the desktop main-navigation label size. The centered desktop labels now use a compact 14px scale.
 - [x] Verify the refined navigation scale and header balance across responsive layouts. The 14px desktop menu remains centered and clear; the independent mobile trigger and header layout are unchanged.
+- [x] Review the homepage hero image overlay and reduce its visual obstruction. A lighter directional overlay now reveals more of the supplied hero image while a subtle copy shadow protects legibility.
+- [x] Verify desktop and mobile hero visibility with protected text and action contrast. The image is visibly clearer across both breakpoints, while the directional overlay and subtle copy shadow retain readable hero text and calls to action.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
