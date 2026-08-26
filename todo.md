@@ -32,3 +32,6 @@
 - [x] Inspect the mobile menu layout and overflow behaviour. The fixed menu did not establish its own touch-scroll context, and the persistent mobile action bar could overlap lower navigation actions.
 - [x] Implement touch-safe scrolling and spacing in the mobile menu.
 - [x] Verify the corrected mobile menu and save a delivery checkpoint. The menu now owns its viewport with vertical touch scrolling, background-scroll locking and no persistent-action-bar overlap.
+- [x] Review the mobile header alignment rules.
+- [x] Align the menu trigger to the far-right header edge.
+- [x] Verify the corrected mobile header and save a delivery checkpoint. The menu icon now sits at the far-right edge with a dedicated touch target and clear separation from the logo.
