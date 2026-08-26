@@ -17,3 +17,6 @@
 - [x] Replace the favicon and build the direct on-page validated enquiry confirmation flow with GDPR consent.
 - [x] Add smooth-scroll, section-reveal and hover refinements across the site.
 - [x] Verify the revised form and interactions, then save a delivery checkpoint. Desktop and mobile reviews confirm the direct form, required consent placement, contact map panel and persistent shared navigation layout are visually coherent.
+- [x] Review the current colour tokens and identify the shared palette changes.
+- [x] Apply the official logo green and magenta palette across shared visual surfaces.
+- [x] Verify visual contrast and responsive presentation, then save a delivery checkpoint. Palette review note: logo green and magenta are retained as division and ribbon cues, while deep ink and brass remain the group-level anchors for readability and corporate balance.
