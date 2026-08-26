@@ -1,0 +1,37 @@
+/** Global Exchange system component: shared Karossy Group navigation, footer and responsive action controls. */
+import { ArrowUpRight, ChevronRight, Menu, X } from "lucide-react";
+import { Link, useLocation } from "wouter";
+import { useEffect, useState, type ReactNode } from "react";
+import { ASSETS } from "@/lib/siteData";
+
+const navItems = [
+  { label: "Real Estate", href: "/real-estate" }, { label: "Properties", href: "/properties" },
+  { label: "Karossy Foods", href: "/foods" }, { label: "About", href: "/about" },
+  { label: "Insights", href: "/insights" }, { label: "Contact", href: "/contact" },
+];
+
+export function ExchangeMark({ compact = false }: { compact?: boolean }) {
+  return <Link href="/" className="brand-mark" aria-label="Karossy Group home"><img src={ASSETS.mark} alt="" />{!compact && <span className="brand-wordmark"><strong>KAROSSY</strong><small>GROUP LTD</small></span>}</Link>;
+}
+
+function Header() {
+  const [menuOpen, setMenuOpen] = useState(false); const [scrolled, setScrolled] = useState(false); const [location] = useLocation();
+  useEffect(() => { const update = () => setScrolled(window.scrollY > 20); update(); window.addEventListener("scroll", update, { passive: true }); return () => window.removeEventListener("scroll", update); }, []);
+  useEffect(() => setMenuOpen(false), [location]);
+  return <>
+    <div className="announcement"><div className="shell announcement-inner"><span>Karossy Group Ltd</span><span className="announcement-rule" /><span>UK Real Estate + International Food Sourcing</span><Link href="/contact" className="announcement-link">Begin an enquiry <ArrowUpRight size={13} /></Link></div></div>
+    <header className={`site-header ${scrolled ? "is-scrolled" : ""}`}><div className="shell header-inner"><ExchangeMark /><nav className="desktop-nav" aria-label="Primary navigation">{navItems.map((item) => <Link key={item.href} href={item.href} className={location === item.href ? "active" : ""}>{item.label}</Link>)}</nav><div className="header-actions"><Link href="/properties" className="text-action">Find a property</Link><Link href="/quote" className="button button-brass">Request a quote <ArrowUpRight size={15} /></Link></div><button className="menu-trigger" onClick={() => setMenuOpen((open) => !open)} aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-expanded={menuOpen}>{menuOpen ? <X size={22} /> : <Menu size={22} />}</button></div></header>
+    <div className={`mobile-menu ${menuOpen ? "open" : ""}`} aria-hidden={!menuOpen}><div className="mobile-menu-links">{navItems.map((item, index) => <Link key={item.href} href={item.href} style={{ transitionDelay: `${index * 35}ms` }}>{item.label}<ChevronRight size={18} /></Link>)}</div><div className="mobile-menu-actions"><Link href="/properties" className="button button-outline">Browse properties</Link><Link href="/quote" className="button button-brass">Request a quote <ArrowUpRight size={15} /></Link></div></div>
+  </>;
+}
+
+function Footer() {
+  return <footer className="site-footer"><div className="shell footer-top"><div className="footer-brand"><ExchangeMark /><p>Building value across property and international food supply, with considered support at every exchange.</p><Link href="/contact" className="footer-contact-link">Start a conversation <ArrowUpRight size={15} /></Link></div><div className="footer-links"><div><p className="footer-label">Real Estate</p><Link href="/properties">Property search</Link><Link href="/services/buy">Buy property</Link><Link href="/services/sell">Sell property</Link><Link href="/services/short-let">Short stays</Link><Link href="/services/invest">Property investment</Link></div><div><p className="footer-label">Karossy Foods</p><Link href="/catalogue">Product catalogue</Link><Link href="/foods#bulk">Wholesale & bulk supply</Link><Link href="/foods#private-label">Private label</Link><Link href="/foods#logistics">Export & logistics</Link><Link href="/quote">Request a food quote</Link></div><div><p className="footer-label">Group</p><Link href="/about">About Karossy Group</Link><Link href="/insights">Insights</Link><Link href="/contact">Contact</Link><Link href="/legal/privacy">Privacy policy</Link><Link href="/legal/terms">Terms & conditions</Link></div></div></div><div className="shell footer-bottom"><p>© {new Date().getFullYear()} Karossy Group Ltd. All rights reserved.</p><div><Link href="/legal/privacy">Privacy</Link><Link href="/legal/terms">Terms</Link><Link href="/legal/cookies">Cookies</Link></div><p className="launch-note">Verify all contact and regulatory details before production launch.</p></div></footer>;
+}
+
+function MobileActionBar() { return <div className="mobile-action-bar" aria-label="Quick enquiry actions"><Link href="/contact">Call request</Link><Link href="/contact">Message request</Link><Link href="/quote" className="mobile-action-primary">Enquire</Link></div>; }
+export function PageFrame({ children }: { children: ReactNode }) { return <><Header /><main>{children}</main><Footer /><MobileActionBar /></>; }
+export function Eyebrow({ children, tone = "brass" }: { children: ReactNode; tone?: "brass" | "estate" | "foods" }) { return <p className={`eyebrow eyebrow-${tone}`}><span />{children}</p>; }
+export function PageIntro({ label, title, intro, tone = "brass", children }: { label: string; title: string; intro: string; tone?: "brass" | "estate" | "foods"; children?: ReactNode }) { return <section className={`page-intro page-intro-${tone}`}><div className="shell page-intro-grid"><div><Eyebrow tone={tone}>{label}</Eyebrow><h1>{title}</h1></div><div className="page-intro-copy"><p>{intro}</p>{children}</div></div></section>; }
+export function SectionHeading({ label, title, copy, tone = "brass", action }: { label: string; title: string; copy?: string; tone?: "brass" | "estate" | "foods"; action?: ReactNode }) { return <div className="section-heading"><div><Eyebrow tone={tone}>{label}</Eyebrow><h2>{title}</h2>{copy && <p>{copy}</p>}</div>{action}</div>; }
+export function ArrowLink({ href, children }: { href: string; children: ReactNode }) { return <Link href={href} className="arrow-link">{children}<ArrowUpRight size={16} /></Link>; }

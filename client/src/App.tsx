@@ -1,42 +1,33 @@
+/** Global Exchange system application: route map for the complete Karossy Group corporate website. */
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import { PageFrame } from "./components/SiteShell";
 import Home from "./pages/Home";
-
+import { RealEstate, Properties, PropertyDetail, ServicePage } from "./pages/EstatePages";
+import { Foods, Catalogue, Quote } from "./pages/FoodPages";
+import { About, Contact, Insights, Legal, NotFound } from "./pages/GroupPages";
 
 function Router() {
-  return (
-    <Switch>
-      <Route path={"/"} component={Home} />
-      <Route path={"/404"} component={NotFound} />
-      {/* Final fallback route */}
-      <Route component={NotFound} />
-    </Switch>
-  );
+  return <PageFrame><Switch>
+    <Route path="/" component={Home} />
+    <Route path="/about" component={About} />
+    <Route path="/real-estate" component={RealEstate} />
+    <Route path="/properties" component={Properties} />
+    <Route path="/properties/:slug" component={PropertyDetail} />
+    <Route path="/services/:service" component={ServicePage} />
+    <Route path="/foods" component={Foods} />
+    <Route path="/catalogue" component={Catalogue} />
+    <Route path="/quote" component={Quote} />
+    <Route path="/insights" component={Insights} />
+    <Route path="/contact" component={Contact} />
+    <Route path="/legal/:document" component={Legal} />
+    <Route component={NotFound} />
+  </Switch></PageFrame>;
 }
 
-// NOTE: About Theme
-// - First choose a default theme according to your design style (dark or light bg), than change color palette in index.css
-//   to keep consistent foreground/background color across components
-// - If you want to make theme switchable, pass `switchable` ThemeProvider and use `useTheme` hook
-
-function App() {
-  return (
-    <ErrorBoundary>
-      <ThemeProvider
-        defaultTheme="light"
-        // switchable
-      >
-        <TooltipProvider>
-          <Toaster />
-          <Router />
-        </TooltipProvider>
-      </ThemeProvider>
-    </ErrorBoundary>
-  );
+export default function App() {
+  return <ErrorBoundary><ThemeProvider defaultTheme="light"><TooltipProvider><Toaster position="top-right" richColors /><Router /></TooltipProvider></ThemeProvider></ErrorBoundary>;
 }
-
-export default App;
