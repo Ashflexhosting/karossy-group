@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "./contact-enhancements.css";
 
 :root{--ink:#10262e;--ink-deep:#08171d;--paper:#f7f5f0;--paper-warm:#eee9df;--brass:#c89a45;--brass-soft:#e2c488;--estate:#557b70;--estate-pale:#dfe9e3;--foods:#b65438;--foods-pale:#f2dfd8;--muted:#647077;--line:rgba(16,38,46,.14);--shadow:0 22px 55px rgba(13,31,36,.12);--radius:6px;color:var(--ink);background:var(--paper)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,sans-serif;font-size:16px;line-height:1.55}button,input,select,textarea{font:inherit}button{border:0}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:-.03em;line-height:.98}h3{line-height:1.2}::selection{background:var(--brass);color:var(--ink-deep)}

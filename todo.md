@@ -9,3 +9,7 @@
 - [x] Prepare the supplied official logo as a deployment-safe website asset.
 - [x] Replace the shared site mark and adjust responsive brand sizing.
 - [x] Verify the official logo across desktop and mobile layouts, then save a delivery checkpoint.
+- [x] Review the existing contact, header, map and branding components.
+- [x] Create a favicon using the official logo symbol.
+- [x] Add an interactive office map, contact-details-based enquiry workflow and enhanced sticky header effect.
+- [x] Verify the contact and navigation experience, then save a delivery checkpoint. Review note: the external map is paired with a branded local location layer, while the map and directions link remain interactive in supported browsers.
