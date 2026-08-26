@@ -13,3 +13,7 @@
 - [x] Create a favicon using the official logo symbol.
 - [x] Add an interactive office map, contact-details-based enquiry workflow and enhanced sticky header effect.
 - [x] Verify the contact and navigation experience, then save a delivery checkpoint. Review note: the external map is paired with a branded local location layer, while the map and directions link remain interactive in supported browsers.
+- [x] Review the current enquiry form, favicon reference and interaction styles.
+- [x] Replace the favicon and build the direct on-page validated enquiry confirmation flow with GDPR consent.
+- [x] Add smooth-scroll, section-reveal and hover refinements across the site.
+- [x] Verify the revised form and interactions, then save a delivery checkpoint. Desktop and mobile reviews confirm the direct form, required consent placement, contact map panel and persistent shared navigation layout are visually coherent.
