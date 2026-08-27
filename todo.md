@@ -161,6 +161,9 @@
 - [x] Map each Why Karossy Group card to a relevant existing detail page: buyer services, export logistics, transaction support and property investment.
 - [x] Convert the Why Karossy Group cards into accessible links while preserving their hover feedback and adding a visible action cue.
 - [x] Verify linked-card destinations, desktop/mobile presentation and keyboard focus, then save a checkpoint. All four links resolve to their intended pages or anchored section, with visible focus and hover styling retained.
+- [x] Review the linked Why Karossy Group card structure and its current mobile side padding. The cards had no contextual visual marker and their edge-to-edge mobile treatment needed clearer interior and action spacing.
+- [x] Add contextual icons and refine the compact mobile card affordance with balanced left and right padding. Each card now has a relevant icon and a dedicated mobile arrow affordance within a padded, tap-friendly card.
+- [x] Verify the revised Why Karossy Group cards across desktop and mobile, then save a checkpoint. Icons are legible, card content remains contained, and the mobile affordance is aligned within the available side padding.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
