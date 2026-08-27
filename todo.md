@@ -94,6 +94,10 @@
 - [x] Review the Foods processing visual section and its current surface treatment.
 - [x] Apply the oxblood-to-burnt-orange background, restrained grain texture and fine linework to the Foods processing section.
 - [x] Verify the updated Foods processing section and its caption contrast across desktop and mobile. The shared directional colour field, linework and grain provide continuity with Global Exchange; white logistics content and the light caption card remain clear at both breakpoints.
+- [x] Review the Foods buyer workflow and quote-form visual treatments.
+- [x] Add subtle processing-stage icons to the Foods workflow.
+- [x] Apply the oxblood-to-burnt-orange treatment to quote-form accents and submit controls.
+- [x] Verify the workflow and quote-form treatments across desktop and mobile. Subtle stage markers clarify the Foods enquiry sequence, while the quote aside, dividers, focused inputs and submit control use the shared oxblood-to-burnt-orange treatment with readable contrast.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
