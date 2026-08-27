@@ -176,6 +176,9 @@
 - [x] Review the Real Estate service-band layout and its responsive horizontal behavior. The labels use an even desktop distribution and an intentionally scrollable mobile row.
 - [x] Add clean dividers between the service-band items while preserving mobile usability. Slim vertical separators now distinguish adjacent labels without breaking the mobile horizontal flow.
 - [x] Verify the divided service band on desktop and mobile, then save a checkpoint. The dividers remain clearly legible at both breakpoints, and mobile keeps its touch-scrollable behavior.
+- [x] Review Real Estate service routes and map appropriate icons to the service-band items. Buy, Sell, Rent, Short Let and Invest map directly to existing service routes and receive house, transaction, key, stay and growth icons respectively.
+- [x] Link service-band items to their detail pages and add route-aware active states with contextual icons. The shared band now appears on Real Estate and service-detail pages so the current route is visibly marked.
+- [x] Verify service-band navigation, active states and responsive presentation, then save a checkpoint. All five links resolve correctly, the Buy page shows its active underline, and the mobile band remains touch-scrollable.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
