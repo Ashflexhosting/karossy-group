@@ -88,6 +88,9 @@
 - [x] Define the Global Exchange food-export processing image composition.
 - [x] Generate and apply a realistic food-export processing image in place of the warehouse image.
 - [x] Verify the replacement image in the Global Exchange section across desktop and mobile. The generated food-export processing visual is integrated in the desktop and stacked mobile layouts without compromising the section’s contrast or editorial balance.
+- [x] Review the Karossy Foods landing page and select a complementary location for a second processing visual.
+- [x] Generate and integrate a second realistic food-processing visual with a descriptive caption and direct quote-page link.
+- [x] Verify the visual, caption and quote navigation across desktop and mobile. The quality-control image and descriptive caption are balanced in the desktop grid and the stacked mobile layout; the complete visual card links directly to the wholesale quotation page.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.

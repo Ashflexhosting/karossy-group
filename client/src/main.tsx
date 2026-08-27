@@ -10,5 +10,6 @@ import "./typography-tokens.css";
 import "./hero-image-visibility.css";
 import "./mobile-hero-motion.css";
 import "./global-exchange-surface.css";
+import "./foods-processing-visual.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
