@@ -82,6 +82,9 @@
 - [x] Verify the responsive header, hero treatment and motion fallback. The announcement strip is absent on mobile with no header gap; desktop and mobile hero imagery retain clear contrast, and the CSS reduced-motion rule fixes the image in place.
 - [x] Review the mobile hero action layout and horizontal space requirements.
 - [x] Keep both hero action buttons on one mobile row and verify tap-target clarity. Equal-width actions retain 44px tap targets; concise mobile labels prevent clipping on narrow phones.
+- [x] Review the current Global Exchange section layout and visual surface.
+- [x] Apply the supplied oxblood-to-burnt-orange background treatment with contrast-safe content styling.
+- [x] Verify the updated Global Exchange section on desktop and mobile. The oxblood-to-burnt-orange surface preserves the supplied reference’s warmth and depth while maintaining legible white content, market labels and logistics imagery at both breakpoints.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
