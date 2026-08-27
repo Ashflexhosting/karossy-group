@@ -18,5 +18,6 @@ import "./foods-category-banner-type.css";
 import "./foods-offer-market-crop.css";
 import "./foods-offer-detail.css";
 import "./site-credit-heading-safeguards.css";
+import "./dark-gold-contrast.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
