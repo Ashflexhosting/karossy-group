@@ -129,6 +129,9 @@
 - [x] Review the current The offer content hierarchy and define the buyer FAQ destination.
 - [x] Apply a two-line headline, supporting subheading, FAQ link and clearly marked export-licence placeholder badge.
 - [x] Verify the refined The offer hierarchy across desktop and mobile. The promise holds to two deliberate lines, the placeholder licence badge is visible without obscuring copy, and the supporting subheading and Buyer FAQ route remain clear at both breakpoints.
+- [x] Review the export-licence placeholder and The offer heading layout.
+- [x] Remove the export-licence placeholder and rebalance the two-line headline.
+- [x] Verify the refined The offer heading across desktop and mobile. The placeholder is removed, while the title retains a clear two-line composition alongside the market image and within the mobile reading flow.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
