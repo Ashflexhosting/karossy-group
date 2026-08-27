@@ -147,6 +147,9 @@
 - [x] Apply #D8D8D8 as the offer-section background and verify responsive contrast across desktop and mobile.
 - [x] Review the home-page The Group section and its dependent visual treatments. Its ink heading and division-card overlays remain contrast-safe against the requested light-grey surface.
 - [x] Apply #D8D8D8 as the The Group section background and verify responsive contrast across desktop and mobile.
+- [x] Review the latest Foods and shared heading visual edits for valid, intentional styling changes. The visual editor emitted duplicate JSX attributes and attempted global component colours that would reduce contrast outside their intended section.
+- [x] Consolidate the approved visual edits into scoped, non-duplicated component and stylesheet rules. Enlarged Foods copy/actions and the black/grey Buyer FAQ treatment are retained without breaking shared heading styles.
+- [x] Verify the affected Foods and shared-heading views across desktop and mobile, then save a checkpoint. The offer remains readable, the Buyer FAQ retains a clear dark surface, and shared headings preserve context-appropriate contrast.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.

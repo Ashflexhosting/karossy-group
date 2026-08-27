@@ -1,4 +1,3 @@
-/** Global Exchange system component: shared Karossy Group navigation, footer and responsive action controls. */
 /** Karossy Group shared shell: persistent navigation, contact pathways and a discreet design credit in the global footer. */
 import { ArrowUpRight, ChevronRight, Menu, X } from "lucide-react";
 import { Link, useLocation } from "wouter";
@@ -46,4 +45,4 @@ export function PageFrame({ children }: { children: ReactNode }) { return <><Scr
 export function Eyebrow({ children, tone = "brass" }: { children: ReactNode; tone?: "brass" | "estate" | "foods" }) { return <p className={`eyebrow eyebrow-${tone}`}><span />{children}</p>; }
 export function PageIntro({ label, title, intro, tone = "brass", children }: { label: string; title: string; intro: string; tone?: "brass" | "estate" | "foods"; children?: ReactNode }) { return <section className={`page-intro page-intro-${tone}`}><div className="shell page-intro-grid"><div><Eyebrow tone={tone}>{label}</Eyebrow><h1>{title}</h1></div><div className="page-intro-copy"><p>{intro}</p>{children}</div></div></section>; }
 export function SectionHeading({ label, title, copy, tone = "brass", action }: { label: string; title: string; copy?: string; tone?: "brass" | "estate" | "foods"; action?: ReactNode }) { return <div className="section-heading"><div><Eyebrow tone={tone}>{label}</Eyebrow><h2>{title}</h2>{copy && <p>{copy}</p>}</div>{action}</div>; }
-export function ArrowLink({ href, children }: { href: string; children: ReactNode }) { return <Link href={href} className="arrow-link">{children}<ArrowUpRight size={16} /></Link>; }
+export function ArrowLink({ href, children, className = "" }: { href: string; children: ReactNode; className?: string }) { return <Link href={href} className={`arrow-link ${className}`.trim()}>{children}<ArrowUpRight size={16} /></Link>; }
