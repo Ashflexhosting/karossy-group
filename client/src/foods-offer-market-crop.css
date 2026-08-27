@@ -1,2 +1,3 @@
 /* Karossy Foods offer visual: foreground dried-fish market detail stays present within the portrait source’s responsive crop. */
 .foods-intro-image img[src*="karossy-foods-dried-fish-market"]{object-position:center 62%}
+.offer-copy{display:grid;gap:13px}.foods-intro-grid .offer-copy p{margin:0}
