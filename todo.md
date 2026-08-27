@@ -158,6 +158,9 @@
 - [x] Review Featured Properties copy spacing, unnumbered Why-card treatment and process-rail marker structure. The list needed more vertical separation, while unnumbered Why cards required an interaction cue independent of numeric labels.
 - [x] Refine the requested card spacing, hover feedback and home-page process markers. Featured listing rows now breathe more, Why cards have restrained brass-led hover feedback, and numbered process markers are replaced by minimal route dashes.
 - [x] Verify the updated home-page interactions and responsive presentation, then save a checkpoint. Desktop and mobile layouts preserve the revised rhythm, while the hover feedback remains restrained and non-disruptive.
+- [x] Map each Why Karossy Group card to a relevant existing detail page: buyer services, export logistics, transaction support and property investment.
+- [x] Convert the Why Karossy Group cards into accessible links while preserving their hover feedback and adding a visible action cue.
+- [x] Verify linked-card destinations, desktop/mobile presentation and keyboard focus, then save a checkpoint. All four links resolve to their intended pages or anchored section, with visible focus and hover styling retained.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
