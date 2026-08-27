@@ -15,5 +15,6 @@ import "./food-workflow-quote.css";
 import "./why-choose-foods.css";
 import "./home-ledger-type.css";
 import "./foods-category-banner-type.css";
+import "./foods-offer-market-crop.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
