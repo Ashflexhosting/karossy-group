@@ -135,6 +135,9 @@
 - [x] Review the The offer image wrapper and existing responsive crop rules.
 - [x] Add decorative border lines and a restrained depth treatment around the market image.
 - [x] Verify the refined image frame across desktop and mobile. Fine offset linework and the warm shadow frame the market photograph without obscuring its product detail at either breakpoint.
+- [x] Inspect the The offer headline width and desktop overflow cause. The fixed 61px offer heading exceeded its constrained copy column at intermediate desktop widths.
+- [x] Adjust headline width and type scale to remove overflow while retaining a two-line composition.
+- [x] Verify the corrected offer headline across desktop and mobile. The two-line title now remains within its column at the reported desktop size and stays contained in the mobile reading flow.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
