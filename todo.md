@@ -104,6 +104,9 @@
 - [x] Review the Foods landing-page sequence and choose a suitable location for the Why Choose Karossy Foods section.
 - [x] Implement the six supplied Karossy Foods strengths in a responsive editorial section.
 - [x] Verify the Why Choose Karossy Foods section across desktop and mobile. The six supplied strengths are readable in a three-column desktop ledger and a single-column mobile sequence, with clear numbering, headings and supporting copy.
+- [x] Review the Why Choose Karossy Foods card numbering and spacing.
+- [x] Remove the numeric markers and rebalance the card content spacing.
+- [x] Verify the unnumbered strengths cards across desktop and mobile. The cards retain a clear heading-and-copy hierarchy without numeric markers in both the desktop ledger and mobile sequence.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
