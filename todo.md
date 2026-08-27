@@ -110,6 +110,9 @@
 - [x] Map each Why Choose Karossy Foods strength to an appropriate existing page or section destination.
 - [x] Add a small trust-reinforcing icon beside each title and make every card a clear accessible link.
 - [x] Verify destinations, icon presentation and responsive card interaction. Each card has a distinct contextual icon, a visible action cue and an accessible link to its related on-page detail, catalogue or quotation destination across desktop and mobile.
+- [x] Inspect the Why Choose Karossy Foods card destinations and identify any unavailable on-page anchors.
+- [x] Repair affected card links so every card reaches visible relevant content. Hash-only router links have been replaced with explicit page-and-anchor URLs on standard anchors.
+- [x] Verify all six linked cards and their responsive interactions. The affected logistics and bulk anchors now resolve through explicit `/foods#...` URLs; catalogue and quote cards retain their direct routes, and the private-label card uses the same corrected page-and-anchor format.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
