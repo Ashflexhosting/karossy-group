@@ -145,6 +145,8 @@
 - [x] Apply and verify a focused mobile overflow correction on the Karossy Foods page by allowing the offer headline to wrap and moderating its small-screen type scale. The full page remains contained at 320px and 375px widths.
 - [x] Review the Karossy Foods offer-section surface and dependent contrast treatments. The section inherited the site paper colour and did not require compensating text-colour changes for the requested light-grey surface.
 - [x] Apply #D8D8D8 as the offer-section background and verify responsive contrast across desktop and mobile.
+- [x] Review the home-page The Group section and its dependent visual treatments. Its ink heading and division-card overlays remain contrast-safe against the requested light-grey surface.
+- [x] Apply #D8D8D8 as the The Group section background and verify responsive contrast across desktop and mobile.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
