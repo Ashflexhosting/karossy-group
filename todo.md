@@ -193,6 +193,9 @@
 - [x] Review product detail structure and define previous/next navigation using the catalogue order. The first and last product wrap to retain continuous browsing.
 - [x] Add accessible previous and next product controls at the bottom of each product detail page, with route labels that identify the destination product.
 - [x] Verify first, middle and last-product browsing flows on desktop and mobile, then save a checkpoint. The first and last entries wrap correctly, middle-product neighbours are correct, and the controls remain tap-friendly on mobile.
+- [x] Audit all gold and brass colour usage across styles, components and generated decorative treatments. The former brass tokens, direct gold CTA gradients, warm header lines and card tints were identified.
+- [x] Replace gold/brass accents with a cohesive magenta-and-blush system that matches the existing brand palette. Magenta replaces the primary accent, blush replaces its light counterpart, and direct gold CTA/header/card treatments are overridden consistently.
+- [x] Verify site-wide contrast and responsive presentation with the new accent system, then save a checkpoint. Magenta calls to action, blush detail accents and dark-surface contrast remain clear across home, Foods, Real Estate and About views on desktop and mobile.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.

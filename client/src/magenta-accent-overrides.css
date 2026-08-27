@@ -1,0 +1,6 @@
+/* Karossy palette refinement: replaces the former gold/brass visual language with brand-aligned magenta and blush accents. */
+:root{--brass:#c60069;--brass-soft:#ffd1e8}
+::selection{background:var(--brass);color:#fff}
+.button-brass,.site-header .button-brass{background:linear-gradient(115deg,#e50d80,#af0057)!important;color:#fff!important;box-shadow:0 7px 16px rgba(198,0,105,.24)!important}.button-brass:hover,.site-header .button-brass:hover{background:linear-gradient(115deg,#f13e9e,#c60069)!important}
+.announcement,.site-header{border-color:rgba(255,209,232,.26)}.site-header.is-scrolled{border-bottom-color:rgba(255,209,232,.3)!important}.team-card:before{background:linear-gradient(145deg,rgba(255,255,255,.08),transparent 58%),repeating-linear-gradient(90deg,transparent 0 42px,rgba(255,209,232,.12) 43px 44px)}
+.why-card-icon{border-color:rgba(255,209,232,.48)}.why-points-without-index>a:hover,.why-points-without-index>a:focus-visible{border-color:rgba(255,209,232,.62)}@media(max-width:620px){.why-card-action{border-color:rgba(255,209,232,.58)}}
