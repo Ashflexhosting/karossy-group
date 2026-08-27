@@ -12,5 +12,6 @@ import "./mobile-hero-motion.css";
 import "./global-exchange-surface.css";
 import "./foods-processing-visual.css";
 import "./food-workflow-quote.css";
+import "./why-choose-foods.css";
 
 createRoot(document.getElementById("root")!).render(<App />);

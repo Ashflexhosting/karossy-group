@@ -101,6 +101,9 @@
 - [x] Review the Request a Quote layout and define the placement for a matching food-processing image.
 - [x] Generate and integrate a matching food-processing image on the Request a Quote page.
 - [x] Verify the image and quote-form layout across desktop and mobile. The portrait food-processing image anchors the enquiry panel without disrupting the desktop form balance or the stacked mobile workflow.
+- [x] Review the Foods landing-page sequence and choose a suitable location for the Why Choose Karossy Foods section.
+- [x] Implement the six supplied Karossy Foods strengths in a responsive editorial section.
+- [x] Verify the Why Choose Karossy Foods section across desktop and mobile. The six supplied strengths are readable in a three-column desktop ledger and a single-column mobile sequence, with clear numbering, headings and supporting copy.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
