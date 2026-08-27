@@ -170,6 +170,9 @@
 - [x] Review the current Why Karossy Group card horizontal padding and hover behavior. Desktop cards used minimal left padding, while mobile cards needed more clearance around content and the action control.
 - [x] Increase the card side padding and tune hover-state spacing without disrupting the mobile affordance. Card interiors are more generous and hover now includes a subtle accent edge alongside the existing movement.
 - [x] Verify the adjusted Why Karossy Group cards on desktop and mobile, then save a checkpoint. Increased side padding preserves content clarity, the mobile arrow remains clear, and no overflow is present.
+- [x] Review the latest Real Estate visual edit and identify the intended typography change. The edit targets the Buy, Sell, Rent, Short Let and Invest estate-band labels, ending at 16px.
+- [x] Consolidate the approved Real Estate service-band typography change into scoped styling. Restored valid page markup and applied the 16px scale only to the estate-band labels.
+- [x] Verify the revised Real Estate page across desktop and mobile, then save a checkpoint. The enlarged labels remain clear on desktop and usable within the intentionally scrollable mobile service band.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
