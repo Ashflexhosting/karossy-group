@@ -150,6 +150,8 @@
 - [x] Review the latest Foods and shared heading visual edits for valid, intentional styling changes. The visual editor emitted duplicate JSX attributes and attempted global component colours that would reduce contrast outside their intended section.
 - [x] Consolidate the approved visual edits into scoped, non-duplicated component and stylesheet rules. Enlarged Foods copy/actions and the black/grey Buyer FAQ treatment are retained without breaking shared heading styles.
 - [x] Verify the affected Foods and shared-heading views across desktop and mobile, then save a checkpoint. The offer remains readable, the Buyer FAQ retains a clear dark surface, and shared headings preserve context-appropriate contrast.
+- [x] Inspect the Karossy Foods offer heading at affected desktop widths and identify the overflow cause. The heading’s previous 51px maximum exceeded the fixed copy column at standard desktop container widths.
+- [x] Refine and verify the desktop offer-heading sizing and wrapping behaviour without weakening mobile responsiveness. The heading remains within its desktop column at 1217px and retains a clear contained mobile stack at 375px.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
