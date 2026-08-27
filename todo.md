@@ -98,6 +98,9 @@
 - [x] Add subtle processing-stage icons to the Foods workflow.
 - [x] Apply the oxblood-to-burnt-orange treatment to quote-form accents and submit controls.
 - [x] Verify the workflow and quote-form treatments across desktop and mobile. Subtle stage markers clarify the Foods enquiry sequence, while the quote aside, dividers, focused inputs and submit control use the shared oxblood-to-burnt-orange treatment with readable contrast.
+- [x] Review the Request a Quote layout and define the placement for a matching food-processing image.
+- [x] Generate and integrate a matching food-processing image on the Request a Quote page.
+- [x] Verify the image and quote-form layout across desktop and mobile. The portrait food-processing image anchors the enquiry panel without disrupting the desktop form balance or the stacked mobile workflow.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
