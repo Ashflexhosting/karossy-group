@@ -138,6 +138,9 @@
 - [x] Inspect the The offer headline width and desktop overflow cause. The fixed 61px offer heading exceeded its constrained copy column at intermediate desktop widths.
 - [x] Adjust headline width and type scale to remove overflow while retaining a two-line composition.
 - [x] Verify the corrected offer headline across desktop and mobile. The two-line title now remains within its column at the reported desktop size and stays contained in the mobile reading flow.
+- [x] Review footer credit placement, tablet offer scaling and long interior heading patterns.
+- [x] Add the Ashflex design credit and apply responsive safeguards to long interior headings where needed.
+- [x] Verify the offer layout at 768px and 1024px tablet widths and audit representative long headings across product, property, service and contact pages for overflow.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
