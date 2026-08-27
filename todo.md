@@ -113,6 +113,9 @@
 - [x] Inspect the Why Choose Karossy Foods card destinations and identify any unavailable on-page anchors.
 - [x] Repair affected card links so every card reaches visible relevant content. Hash-only router links have been replaced with explicit page-and-anchor URLs on standard anchors.
 - [x] Verify all six linked cards and their responsive interactions. The affected logistics and bulk anchors now resolve through explicit `/foods#...` URLs; catalogue and quote cards retain their direct routes, and the private-label card uses the same corrected page-and-anchor format.
+- [x] Review the homepage post-hero banner text sizes and responsive behavior.
+- [x] Increase the banner text scale while retaining the existing three-panel composition.
+- [x] Verify the enlarged banner typography across desktop and mobile. The post-hero panel copy, labels and statement are more prominent while the desktop grid and mobile stacked layout retain clear balance.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.

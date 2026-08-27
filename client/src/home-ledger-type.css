@@ -1,0 +1,4 @@
+/* Karossy Group home ledger: enlarge the post-hero banner’s short-form text without diluting the disciplined three-panel hierarchy. */
+.hero-ledger-grid{min-height:150px}.hero-ledger-grid>div{padding-top:28px;padding-bottom:28px}.hero-ledger span{font-size:25px}.hero-ledger p{max-width:270px;font-size:15px!important;line-height:1.55;margin:4px 0 14px}.hero-ledger a{font-size:11px}.hero-ledger-statement{font-size:30px}
+@media(max-width:920px){.hero-ledger-grid{min-height:0}}
+@media(max-width:620px){.hero-ledger-grid>div{padding:22px 0}.hero-ledger span{font-size:24px}.hero-ledger p{max-width:300px;font-size:15px!important;line-height:1.58;margin:4px 0 13px}.hero-ledger a{font-size:11px}}

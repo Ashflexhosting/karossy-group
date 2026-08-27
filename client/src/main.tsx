@@ -13,5 +13,6 @@ import "./global-exchange-surface.css";
 import "./foods-processing-visual.css";
 import "./food-workflow-quote.css";
 import "./why-choose-foods.css";
+import "./home-ledger-type.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
