@@ -1,7 +1,8 @@
 /** Global Exchange system application: route map for the complete Karossy Group corporate website. */
+/** Karossy Group application shell: routes use the Vite base path so the static GitHub Pages project URL remains navigable. */
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { Route, Switch } from "wouter";
+import { Route, Router as WouterRouter, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { PageFrame } from "./components/SiteShell";
@@ -31,5 +32,6 @@ function Router() {
 }
 
 export default function App() {
-  return <ErrorBoundary><ThemeProvider defaultTheme="light"><TooltipProvider><Toaster position="top-right" richColors /><Router /></TooltipProvider></ThemeProvider></ErrorBoundary>;
+  const routerBase = import.meta.env.BASE_URL === "/" ? undefined : import.meta.env.BASE_URL.replace(/\/$/, "");
+  return <ErrorBoundary><ThemeProvider defaultTheme="light"><TooltipProvider><Toaster position="top-right" richColors /><WouterRouter base={routerBase}><Router /></WouterRouter></TooltipProvider></ThemeProvider></ErrorBoundary>;
 }
