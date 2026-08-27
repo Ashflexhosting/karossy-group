@@ -205,6 +205,9 @@
 - [x] Inspect the latest GitHub main revision against the local production project state. Local and GitHub main both resolve to 4c5a8484bf58b9dbcc665503f041b4629990b524.
 - [x] Synchronize any newer GitHub changes into the project before production publication. No newer GitHub revision was available to merge.
 - [x] Verify the synchronized build and publish the production version. TypeScript and production builds pass against GitHub main revision 4c5a8484bf58b9dbcc665503f041b4629990b524.
+- [x] Review GitHub Pages status and the Vite static-build configuration for repository hosting. Pages is enabled for workflow deployment at the repository project URL, while the original static build requires a repository base path and externally resolved managed assets.
+- [x] Add a GitHub Pages deployment workflow and compatible asset-base configuration. The workflow builds the client, publishes a SPA fallback and uses the live Manus origin for managed image assets.
+- [ ] Push the GitHub Pages configuration and verify the published project site.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.

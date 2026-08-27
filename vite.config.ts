@@ -15,6 +15,8 @@ const PROJECT_ROOT = import.meta.dirname;
 const LOG_DIR = path.join(PROJECT_ROOT, ".manus-logs");
 const MAX_LOG_SIZE_BYTES = 1 * 1024 * 1024; // 1MB per log file
 const TRIM_TARGET_BYTES = Math.floor(MAX_LOG_SIZE_BYTES * 0.6); // Trim to 60% to avoid constant re-trimming
+const IS_GITHUB_PAGES_BUILD = process.env.GITHUB_PAGES === "true";
+const GITHUB_PAGES_ASSET_ORIGIN = "https://karossyweb-axuuttfy.manus.space";
 
 type LogSource = "browserConsole" | "networkRequests" | "sessionReplay";
 
@@ -203,10 +205,27 @@ function vitePluginStorageProxy(): Plugin {
   };
 }
 
-const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy()];
+function vitePluginGitHubPagesAssets(): Plugin {
+  const rewriteManagedAssets = (source: string) => source.replace(/(["'`])\/manus-storage\//g, `$1${GITHUB_PAGES_ASSET_ORIGIN}/manus-storage/`);
+  return {
+    name: "github-pages-managed-assets",
+    enforce: "pre",
+    transform(code, id) {
+      if (!IS_GITHUB_PAGES_BUILD || !id.includes(`${path.sep}client${path.sep}`)) return null;
+      const transformed = rewriteManagedAssets(code);
+      return transformed === code ? null : { code: transformed, map: null };
+    },
+    transformIndexHtml(html) {
+      return IS_GITHUB_PAGES_BUILD ? rewriteManagedAssets(html) : html;
+    },
+  };
+}
+
+const plugins = [vitePluginGitHubPagesAssets(), react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy()];
 
 export default defineConfig({
   plugins,
+  base: IS_GITHUB_PAGES_BUILD ? "/karossy-group/" : "/",
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "client", "src"),
