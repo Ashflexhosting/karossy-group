@@ -116,6 +116,9 @@
 - [x] Review the homepage post-hero banner text sizes and responsive behavior.
 - [x] Increase the banner text scale while retaining the existing three-panel composition.
 - [x] Verify the enlarged banner typography across desktop and mobile. The post-hero panel copy, labels and statement are more prominent while the desktop grid and mobile stacked layout retain clear balance.
+- [x] Review the Karossy Foods category-banner text sizing and responsive wrapping.
+- [x] Increase the category banner text scale while preserving clear horizontal navigation.
+- [x] Verify the enlarged category banner typography across desktop and mobile. The category label and links are more prominent on desktop and remain readable within the horizontal mobile navigation treatment.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.

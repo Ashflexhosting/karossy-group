@@ -1,0 +1,3 @@
+/* Karossy Foods category bar: larger navigational typography beneath the hero, with compact overflow-safe mobile rhythm. */
+.food-category-bar>div{min-height:76px;gap:27px}.food-category-bar span{font-size:11px;letter-spacing:.13em}.food-category-bar a{font-size:13px}
+@media(max-width:620px){.food-category-bar>div{min-height:68px;gap:19px}.food-category-bar span{font-size:11px}.food-category-bar a{font-size:13px}}
