@@ -124,6 +124,8 @@
 - [x] Verify the replacement image across desktop and mobile. The supplied dried-fish market photograph preserves clear foreground product detail in the wide desktop and stacked mobile The offer layouts.
 - [x] Review the revised Karossy Foods The offer copy and responsive text treatment. The supplied copy is preserved and structured into three readable paragraphs rather than collapsed as one text block.
 - [x] Validate the longer offer copy across desktop and mobile, then save a delivery checkpoint. The three-paragraph structure remains readable beside the desktop image and in the stacked mobile flow.
+- [ ] Review the revised Karossy Foods The offer headline in context.
+- [x] Validate the updated headline across desktop and mobile, then save a delivery checkpoint. The headline remains prominent beside the supplied dried-fish image on desktop and fits cleanly into the mobile reading sequence.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
