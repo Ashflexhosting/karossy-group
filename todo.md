@@ -186,6 +186,10 @@
 - [x] Add linked icon-led category items, dividers and a mobile scroll cue while enabling filtered catalogue routes. Each item now routes to matching products, and mobile receives a non-blocking Swipe cue.
 - [x] Correct the catalogue query parsing to use the router’s search hook, ensuring category and product links reliably display matching filtered results.
 - [x] Verify category links, filtered catalogue results and responsive presentation, then save a checkpoint. Broad category and product-specific links display the correct products, and the mobile bar retains its scroll cue without blocking touch interaction.
+- [x] Review category-to-product detail mapping and the current category-bar active-state behavior. The bar maps to its corresponding representative product details, and active state must persist on those detail routes.
+- [x] Route category-bar links to product detail pages, add active highlighting and remove the mobile Swipe cue. The shared bar now appears on product details and marks the selected representative product.
+- [x] Preserve the selected category in the product-detail URL to prevent duplicate mapped categories from showing more than one active state.
+- [x] Verify detail destinations, active styling and responsive category-bar presentation, then save a checkpoint. Each selected category opens a product detail page with one clear active highlight, and mobile remains contained without a Swipe control.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
