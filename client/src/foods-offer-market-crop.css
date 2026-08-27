@@ -1,3 +1,5 @@
 /* Karossy Foods offer visual: foreground dried-fish market detail stays present within the portrait source’s responsive crop. */
+.foods-intro-image{position:relative;isolation:isolate;padding:0 14px 14px 0}.foods-intro-image:before{content:"";position:absolute;z-index:0;inset:14px 0 0 14px;background:#9d2112;opacity:.82}.foods-intro-image:after{content:"";position:absolute;z-index:2;inset:-11px 25px 25px -11px;border:1px solid rgba(157,33,18,.62);pointer-events:none}.foods-intro-image img{position:relative;z-index:1;box-shadow:9px 11px 24px rgba(75,24,12,.17)}
 .foods-intro-image img[src*="karossy-foods-dried-fish-market"]{object-position:center 62%}
 .offer-copy{display:grid;gap:13px}.foods-intro-grid .offer-copy p{margin:0}
+@media(max-width:620px){.foods-intro-image{padding:0 10px 10px 0}.foods-intro-image:before{inset:10px 0 0 10px}.foods-intro-image:after{inset:-7px 17px 17px -7px}.foods-intro-image img{box-shadow:7px 9px 18px rgba(75,24,12,.15)}}

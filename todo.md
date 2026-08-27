@@ -132,6 +132,9 @@
 - [x] Review the export-licence placeholder and The offer heading layout.
 - [x] Remove the export-licence placeholder and rebalance the two-line headline.
 - [x] Verify the refined The offer heading across desktop and mobile. The placeholder is removed, while the title retains a clear two-line composition alongside the market image and within the mobile reading flow.
+- [x] Review the The offer image wrapper and existing responsive crop rules.
+- [x] Add decorative border lines and a restrained depth treatment around the market image.
+- [x] Verify the refined image frame across desktop and mobile. Fine offset linework and the warm shadow frame the market photograph without obscuring its product detail at either breakpoint.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
