@@ -193,6 +193,9 @@
 - [x] Review product detail structure and define previous/next navigation using the catalogue order. The first and last product wrap to retain continuous browsing.
 - [x] Add accessible previous and next product controls at the bottom of each product detail page, with route labels that identify the destination product.
 - [x] Verify first, middle and last-product browsing flows on desktop and mobile, then save a checkpoint. The first and last entries wrap correctly, middle-product neighbours are correct, and the controls remain tap-friendly on mobile.
+- [x] Review the latest magenta-and-blush palette changes to reverse.
+- [x] Restore the prior gold/brass visual palette and remove the replacement accent overrides.
+- [x] Verify the restored accent palette on desktop and mobile. The original gold CTA, headline and editorial accent treatments are back, with TypeScript and production builds passing.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
