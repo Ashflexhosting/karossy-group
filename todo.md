@@ -167,6 +167,9 @@
 - [x] Review the current Why Karossy Group icon and card-action layout. Icons were horizontally aligned with the headings, while the mobile arrow control was already independent.
 - [x] Move the contextual icons above each Why Karossy Group card heading while retaining the mobile action affordance. Icons now form a compact top-to-bottom hierarchy above their card titles.
 - [x] Verify icon placement and card spacing across desktop and mobile, then save a checkpoint. The icons sit above their headings with consistent spacing, and the mobile action control remains distinct and contained.
+- [x] Review the current Why Karossy Group card horizontal padding and hover behavior. Desktop cards used minimal left padding, while mobile cards needed more clearance around content and the action control.
+- [x] Increase the card side padding and tune hover-state spacing without disrupting the mobile affordance. Card interiors are more generous and hover now includes a subtle accent edge alongside the existing movement.
+- [x] Verify the adjusted Why Karossy Group cards on desktop and mobile, then save a checkpoint. Increased side padding preserves content clarity, the mobile arrow remains clear, and no overflow is present.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
