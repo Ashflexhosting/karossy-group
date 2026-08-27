@@ -173,6 +173,9 @@
 - [x] Review the latest Real Estate visual edit and identify the intended typography change. The edit targets the Buy, Sell, Rent, Short Let and Invest estate-band labels, ending at 16px.
 - [x] Consolidate the approved Real Estate service-band typography change into scoped styling. Restored valid page markup and applied the 16px scale only to the estate-band labels.
 - [x] Verify the revised Real Estate page across desktop and mobile, then save a checkpoint. The enlarged labels remain clear on desktop and usable within the intentionally scrollable mobile service band.
+- [x] Review the Real Estate service-band layout and its responsive horizontal behavior. The labels use an even desktop distribution and an intentionally scrollable mobile row.
+- [x] Add clean dividers between the service-band items while preserving mobile usability. Slim vertical separators now distinguish adjacent labels without breaking the mobile horizontal flow.
+- [x] Verify the divided service band on desktop and mobile, then save a checkpoint. The dividers remain clearly legible at both breakpoints, and mobile keeps its touch-scrollable behavior.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
