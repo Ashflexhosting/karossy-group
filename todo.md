@@ -199,6 +199,9 @@
 - [x] Audit all gold/brass labels, links, controls and fine-line accents on dark site surfaces. The hero, group ledger, Why section, team, global exchange, Foods logistics, footer and dark nav treatments were reviewed.
 - [x] Apply contrast-safe gold and supporting text treatments without changing the restored visual palette. A lighter accessible gold and brighter supporting copy are now scoped to dark surfaces and keyboard focus controls.
 - [x] Verify dark-section contrast and responsive presentation, then save a checkpoint. Gold labels, links and focus states are visibly clearer against dark surfaces, while supporting copy remains readable across desktop and mobile.
+- [ ] Inspect the repository status, active branch and configured GitHub remotes.
+- [ ] Commit the latest verified website refinements with a descriptive message.
+- [ ] Push the commit to the configured GitHub branch and confirm the remote revision.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
