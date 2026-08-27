@@ -155,6 +155,9 @@
 - [x] Review the latest shared-heading and home-page visual edits for valid, intended styling changes. The editor duplicated styles across parent elements, but the intended changes were larger body copy and removed Why Karossy Group numeric markers.
 - [x] Consolidate the approved home-page content-scale and process-marker changes into scoped, non-duplicated rules. Section copy now follows the requested scale, while the Why section is intentionally unnumbered.
 - [x] Verify the updated home page and shared-heading behaviour on desktop and mobile, then save a checkpoint. The larger copy remains contained, the unnumbered Why section has a clear rhythm, and contextual heading contrast is preserved.
+- [x] Review Featured Properties copy spacing, unnumbered Why-card treatment and process-rail marker structure. The list needed more vertical separation, while unnumbered Why cards required an interaction cue independent of numeric labels.
+- [x] Refine the requested card spacing, hover feedback and home-page process markers. Featured listing rows now breathe more, Why cards have restrained brass-led hover feedback, and numbered process markers are replaced by minimal route dashes.
+- [x] Verify the updated home-page interactions and responsive presentation, then save a checkpoint. Desktop and mobile layouts preserve the revised rhythm, while the hover feedback remains restrained and non-disruptive.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
