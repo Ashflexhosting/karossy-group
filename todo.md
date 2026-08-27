@@ -141,6 +141,8 @@
 - [x] Review footer credit placement, tablet offer scaling and long interior heading patterns.
 - [x] Add the Ashflex design credit and apply responsive safeguards to long interior headings where needed.
 - [x] Verify the offer layout at 768px and 1024px tablet widths and audit representative long headings across product, property, service and contact pages for overflow.
+- [x] Inspect the Karossy Foods page at narrow mobile widths and identify the source of reported horizontal overflow. The non-wrapping offer headline was wider than the available copy column on small devices.
+- [x] Apply and verify a focused mobile overflow correction on the Karossy Foods page by allowing the offer headline to wrap and moderating its small-screen type scale. The full page remains contained at 320px and 375px widths.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
