@@ -179,6 +179,9 @@
 - [x] Review Real Estate service routes and map appropriate icons to the service-band items. Buy, Sell, Rent, Short Let and Invest map directly to existing service routes and receive house, transaction, key, stay and growth icons respectively.
 - [x] Link service-band items to their detail pages and add route-aware active states with contextual icons. The shared band now appears on Real Estate and service-detail pages so the current route is visibly marked.
 - [x] Verify service-band navigation, active states and responsive presentation, then save a checkpoint. All five links resolve correctly, the Buy page shows its active underline, and the mobile band remains touch-scrollable.
+- [x] Review the latest Karossy Foods category-bar edit and identify the intended label and typography changes. The requested final treatment is “Product categories:” at 13px, with each linked category at 14px.
+- [x] Consolidate the approved category-bar label and type scale into scoped styling. Removed duplicated visual-editor JSX attributes while retaining the requested label punctuation and category-link scale.
+- [x] Verify the revised category bar on desktop and mobile, then save a checkpoint. The updated label and links remain clear on desktop and retain the horizontal mobile reading flow.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
