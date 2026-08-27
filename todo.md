@@ -182,6 +182,10 @@
 - [x] Review the latest Karossy Foods category-bar edit and identify the intended label and typography changes. The requested final treatment is “Product categories:” at 13px, with each linked category at 14px.
 - [x] Consolidate the approved category-bar label and type scale into scoped styling. Removed duplicated visual-editor JSX attributes while retaining the requested label punctuation and category-link scale.
 - [x] Verify the revised category bar on desktop and mobile, then save a checkpoint. The updated label and links remain clear on desktop and retain the horizontal mobile reading flow.
+- [x] Review category records, the catalogue filtering behavior and the current responsive category bar. Category records include shared broader groups, so Snails and Crayfish use precise product-filter routes while other entries use category filters.
+- [x] Add linked icon-led category items, dividers and a mobile scroll cue while enabling filtered catalogue routes. Each item now routes to matching products, and mobile receives a non-blocking Swipe cue.
+- [x] Correct the catalogue query parsing to use the router’s search hook, ensuring category and product links reliably display matching filtered results.
+- [x] Verify category links, filtered catalogue results and responsive presentation, then save a checkpoint. Broad category and product-specific links display the correct products, and the mobile bar retains its scroll cue without blocking touch interaction.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
