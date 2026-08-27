@@ -209,7 +209,7 @@
 - [x] Add a GitHub Pages deployment workflow and compatible asset-base configuration. The workflow builds the client, publishes a SPA fallback and uses the live Manus origin for managed image assets.
 - [x] Resolve the initial Pages workflow setup failure by allowing pnpm/action-setup to use the exact pnpm version declared in package.json.
 - [x] Correct the GitHub Pages router base after public verification identified the repository path as an unmatched client-side route.
-- [ ] Push the GitHub Pages configuration and verify the published project site.
+- [x] Push the GitHub Pages configuration and verify the published project site. The home route and a direct Karossy Foods deep link both render through the public GitHub Pages fallback, with repository-prefixed navigation and managed images resolved from the live Manus origin.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
 - [x] Verify header balance and save a delivery checkpoint. The 14px navigation is centered between the logo and right-side actions without overlap.
