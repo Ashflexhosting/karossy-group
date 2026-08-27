@@ -207,6 +207,7 @@
 - [x] Verify the synchronized build and publish the production version. TypeScript and production builds pass against GitHub main revision 4c5a8484bf58b9dbcc665503f041b4629990b524.
 - [x] Review GitHub Pages status and the Vite static-build configuration for repository hosting. Pages is enabled for workflow deployment at the repository project URL, while the original static build requires a repository base path and externally resolved managed assets.
 - [x] Add a GitHub Pages deployment workflow and compatible asset-base configuration. The workflow builds the client, publishes a SPA fallback and uses the live Manus origin for managed image assets.
+- [x] Resolve the initial Pages workflow setup failure by allowing pnpm/action-setup to use the exact pnpm version declared in package.json.
 - [ ] Push the GitHub Pages configuration and verify the published project site.
 - [x] Review the desktop header layout and navigation typography.
 - [x] Increase main-menu items to 14px and center the desktop navigation.
