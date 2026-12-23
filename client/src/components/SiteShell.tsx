@@ -5,8 +5,8 @@ import { useEffect, useState, type ReactNode } from "react";
 import { CONTACT } from "@/lib/contact";
 
 const navItems = [
-  { label: "Real Estate", href: "/real-estate" }, { label: "Properties", href: "/properties" },
-  { label: "Karossy Foods", href: "/foods" }, { label: "About", href: "/about" },
+  { label: "Karossy Foods", href: "/foods" }, { label: "Real Estate", href: "/real-estate" },
+  { label: "Properties", href: "/properties" }, { label: "About", href: "/about" },
   { label: "Insights", href: "/insights" }, { label: "Contact", href: "/contact" },
 ];
 
