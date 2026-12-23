@@ -1,6 +1,7 @@
 /** Global Exchange system data: illustrative presentation inventory for the static Karossy Group website. */
 export const ASSETS = {
   hero: "/manus-storage/karossy-global-exchange-hero_fdba68f9.jpg",
+  foodsHero: "/manus-storage/karossy-food-export-banner_7c03bbbd.webp",
   propertyFeature: "/manus-storage/karossy-real-estate-feature_13b5fa35.jpg",
   foodsFeature: "/manus-storage/karossy-foods-products_1d137de5.jpg",
   logistics: "/manus-storage/karossy-logistics-global_c7abf019.jpg",
