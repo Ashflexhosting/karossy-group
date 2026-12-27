@@ -225,7 +225,7 @@ const plugins = [vitePluginGitHubPagesAssets(), react(), tailwindcss(), jsxLocPl
 
 export default defineConfig({
   plugins,
-  base: IS_GITHUB_PAGES_BUILD ? "/karossy-group/" : "/",
+  base: "/",
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "client", "src"),
