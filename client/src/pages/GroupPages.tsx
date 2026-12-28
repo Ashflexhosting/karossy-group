@@ -23,7 +23,35 @@ export function Contact() {
   const errors = { name: form.name.trim().length < 2 ? "Enter your full name." : "", email: !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email) ? "Enter a valid email address." : "", type: !form.type ? "Select an enquiry type." : "", message: form.message.trim().length < 20 ? "Please add at least 20 characters so we can understand your enquiry." : "", consent: !form.consent ? "Consent is required before you can submit an enquiry." : "" };
   const updateText = (field: "name" | "email" | "type" | "company" | "message") => (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => { setForm((current) => ({ ...current, [field]: event.target.value })); setTouched((current) => ({ ...current, [field]: true })); setSubmitted(false); };
   const markTouched = (field: string) => () => setTouched((current) => ({ ...current, [field]: true }));
-  const submit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); setTouched({ name: true, email: true, type: true, message: true, consent: true }); if (Object.values(errors).some(Boolean)) return; setSubmitted(true); };
+    const submit = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setTouched({ name: true, email: true, type: true, message: true, consent: true });
+    if (Object.values(errors).some(Boolean)) return;
+    try {
+      const response = await fetch("https://web3forms.com", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          access_key: "c399dd4a-38cd-40ff-a8ed-0d3fd74e6e4f",
+          subject: `New ${form.type} - Karossy Group Ltd`,
+          name: form.name,
+          email: form.email,
+          enquiry_type: form.type,
+          company: form.company,
+          message: form.message,
+        }),
+      });
+      const result = await response.json();
+      if (result.success) {
+        setSubmitted(true);
+      } else {
+        alert("Could not send message. Please try again or email us directly.");
+      }
+    } catch {
+      alert("Network error. Please try again or email us directly.");
+    }
+  };
+
   const reset = () => { setForm({ name: "", email: "", type: "", company: "", message: "", consent: false }); setTouched({}); setSubmitted(false); };
   const directionsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CONTACT.address)}`; const mapEmbedHref = `https://www.google.com/maps?q=${encodeURIComponent(CONTACT.address)}&z=15&output=embed`;
   const fieldState = (field: keyof typeof errors) => touched[field] && errors[field] ? "field-invalid" : touched[field] ? "field-valid" : "";
